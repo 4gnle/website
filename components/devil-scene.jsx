@@ -476,7 +476,6 @@ function makeCrawler(skin) {
 
 export default function DevilScene() {
   const host = useRef(null);
-  const soundControl = useRef(null);
   useEffect(() => {
     const container = host.current;
     let renderer;
@@ -578,22 +577,23 @@ export default function DevilScene() {
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const screech = new Audio("/scary-sound.mp3");
     screech.volume = .55;
-    const button = soundControl.current;
     let disposed = false;
     let soundStarted = false;
     let soundPending = false;
+    let soundFailureReported = false;
     function playScreech(event) {
       if (soundStarted || soundPending || document.hidden ||
-        (event && event.target !== button && event.target?.closest?.("button, a, dialog"))) return;
+        (event && event.target?.closest?.("button, a, dialog"))) return;
       soundPending = true;
       screech.play().then(() => {
         soundStarted = true;
-        if (!disposed) button.hidden = true;
-      }).catch(() => {
-        if (!disposed) button.hidden = false;
+      }).catch(error => {
+        if (!disposed && !soundFailureReported) {
+          console.warn("Devil screech autoplay was blocked; it will retry after user interaction.", error);
+          soundFailureReported = true;
+        }
       }).finally(() => { soundPending = false; });
     }
-    button.addEventListener("click", playScreech);
     window.addEventListener("pointerup", playScreech);
     window.addEventListener("keydown", playScreech);
     function entrance(t) {
@@ -667,8 +667,7 @@ export default function DevilScene() {
       renderer.render(scene, camera);
     }
     draw();
-    if (!reducedMotion) playScreech();
-    else button.hidden = false;
+    playScreech();
     renderer.setAnimationLoop(animate);
     const observer = new ResizeObserver(draw);
     observer.observe(container);
@@ -682,7 +681,6 @@ export default function DevilScene() {
       window.removeEventListener("pointerup", playScreech);
       window.removeEventListener("keydown", playScreech);
       disposed = true;
-      button.removeEventListener("click", playScreech);
       wall.geometry.dispose();
       key.shadow.dispose();
       wall.material.dispose();
@@ -710,6 +708,5 @@ export default function DevilScene() {
   }, []);
   return <>
     <div className="devil-scene" ref={host} role="img" aria-label="Charcoal-skinned fanged creature crawling headfirst down a shadowed wall" />
-    <button hidden ref={soundControl} className="devil-sound" type="button">Play screech</button>
   </>;
 }
