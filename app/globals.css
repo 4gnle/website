@@ -317,3 +317,55 @@ body {
     transition: none;
   }
 }
+
+.landing {
+  min-height: 100dvh;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+.landing-art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.landing nav {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+}
+
+.landing nav a {
+  color: inherit;
+  text-underline-offset: .25em;
+}
+
+.devil-scene {
+  position: absolute;
+  inset: 0;
+  background: #000 url('/devil.webp') center bottom / contain no-repeat;
+}
+
+@media (max-width: 600px) {
+  .landing {
+    align-items: flex-start;
+    padding-top: max(1.25rem, env(safe-area-inset-top));
+  }
+}
+
+.devil-sound {
+  position: absolute;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(max(2rem, env(safe-area-inset-bottom)) + 3.5rem);
+  z-index: 1;
+  border: 0;
+  padding: .5rem .75rem;
+  color: #ccc;
+  background: #080808;
+  font: inherit;
+  cursor: pointer;
+}

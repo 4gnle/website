@@ -1,3 +1,25 @@
+import { Surprise } from "@/components/surprise";
+import DevilScene from "@/components/devil-scene";
+import Link from "next/link";
+
+export default function Home() {
+  return (
+    <main className="landing">
+      <div className="landing-art">
+        <DevilScene />
+      </div>
+      <nav aria-label="Main links">
+        <Link href="/movies">Movies</Link>
+        <Link href="/writings">Writings</Link>
+        <a href="https://www.instagram.com/4gnlefitness/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.x.com/4gnle" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </nav>
+      <Surprise />
+    </main>
+  );
+}
+
+/* Previous landing page, including résumé, story and project links.
 "use client";
 
 import { Fragment, useEffect, useRef, useState } from "react";
@@ -114,51 +136,7 @@ export default function Home() {
         </nav>
         </div>
         <p className="movies-link"><Link href="/movies">FAVORITE MOVIES ↗</Link></p>
-        <section className="writing" aria-labelledby="writing-title">
-          <h2 id="writing-title">Writing</h2>
-          <ul>
-            <li>
-              <a
-                href="https://x.com/4gnle/status/2106888489052606908"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                How to navigate life in times of uncertainty
-              </a>
-              <time dateTime="2026-10-04T23:25:34.542Z">October 4, 2026</time>
-            </li>
-            <li>
-              <a
-                href="https://x.com/4gnle/status/2106374057562161414"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Agency is overrated, it’s grit all the way down
-              </a>
-              <time dateTime="2026-10-03T13:21:24.517Z">October 3, 2026</time>
-            </li>
-            <li>
-              <a
-                href="https://x.com/4gnle/status/2105823288668647464"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                It’s almost over
-              </a>
-              <time dateTime="2026-10-02T00:52:50.980Z">October 1, 2026</time>
-            </li>
-            <li>
-              <a
-                href="https://x.com/4gnle/status/2105437794738868537"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                The everything app... too big and smart to compete against
-              </a>
-              <time dateTime="2026-09-30T23:21:02.065Z">September 30, 2026</time>
-            </li>
-          </ul>
-        </section>
+
         <dialog
           ref={overviewDialog}
           id="quick-overview"
@@ -357,3 +335,4 @@ export default function Home() {
     </main>
   );
 }
+*/
