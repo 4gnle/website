@@ -204,6 +204,32 @@ function makeTeeth(enamel) {
   return teeth;
 }
 
+function makeChestInscription() {
+  const canvas = document.createElement("canvas");
+  canvas.width = 512;
+  canvas.height = 160;
+  const context = canvas.getContext("2d");
+  context.font = "bold 88px Georgia, serif";
+  context.textAlign = "center";
+  context.textBaseline = "middle";
+  context.lineJoin = "round";
+  context.lineWidth = 9;
+  context.strokeStyle = "#281716";
+  context.strokeText("im a bum", 256, 80);
+  context.fillStyle = "#d8c6b8";
+  context.shadowColor = "rgba(120, 12, 16, .75)";
+  context.shadowBlur = 12;
+  context.fillText("im a bum", 256, 80);
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  const material = new THREE.MeshBasicMaterial({
+    map: texture, transparent: true, depthWrite: false, side: THREE.DoubleSide, toneMapped: false,
+  });
+  const inscription = new THREE.Mesh(new THREE.PlaneGeometry(.78, .24), material);
+  inscription.position.set(0, -1.08, .39);
+  return inscription;
+}
+
 function makeLiquidSkin(time) {
   // A repeating volume follows the sculpt through bends without UV seams.
   const size = 32;
@@ -531,6 +557,8 @@ export default function DevilScene() {
     const crawler = makeCrawler(skin);
     const creature = new THREE.Group();
     creature.add(bust, crawler.group);
+    const chestInscription = makeChestInscription();
+    creature.add(chestInscription);
     const feathers = makeFeathers();
     scene.add(feathers.group, creature, new THREE.HemisphereLight(0xbfc6cc, 0x605a56, .20));
     renderer.shadowMap.enabled = true;
@@ -688,6 +716,9 @@ export default function DevilScene() {
       screech.removeAttribute("src");
       screech.load();
       crawler.dispose();
+      chestInscription.geometry.dispose();
+      chestInscription.material.map.dispose();
+      chestInscription.material.dispose();
       window.removeEventListener("pointermove", follow);
       window.removeEventListener("blur", center);
       document.documentElement.removeEventListener("pointerleave", center);
