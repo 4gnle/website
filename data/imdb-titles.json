@@ -9358,5 +9358,59 @@
     "type": "tvSeries",
     "year": 2017,
     "poster": "https://m.media-amazon.com/images/M/MV5BYTk4NDA4MGMtNjliOC00MjExLWI1YzctOTc4NWIxM2I1YjM5XkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt1355642": {
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "type": "tvSeries",
+    "year": 2009,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzNiODA5NjYtYWExZS00OTc4LTg3N2ItYWYwYTUyYmM5MWViXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt1756855": {
+    "title": "Coyote vs. Acme",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDg5NDFkNTctZWE2ZC00MDYzLThlYjItZTljZDY3NTcwNjA3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt2321405": {
+    "title": "My Life as a Zucchini",
+    "type": "movie",
+    "year": 2016,
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmMyMTBmZmMtZjNiNS00OTBiLThjZjUtNDQwZTE4MGVjYTFiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt23736044": {
+    "title": "Monster",
+    "type": "movie",
+    "year": 2023,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGJjYzVhYjEtNWYwMy00YTk5LWExMjYtNTdjODMyZTU3MzQwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt27369017": {
+    "title": "Hope",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt34206385": {
+    "title": "Primetime",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt35410859": {
+    "title": "Fjord",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGQwZTQ0YzgtZjk5Mi00NTg1LTg0MmMtZmNjNGUwYjhjNWJhXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt35538033": {
+    "title": "Resident Evil",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGZjZWI1NTItOGUwZC00YWZkLWIxZWEtNzE2ZTIxODdjNmZmXkEyXkFqcGc@._V1_.jpg"
+  },
+  "tt45368240": {
+    "title": "You Can See Everything",
+    "type": "movie",
+    "year": 2026,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_.jpg"
   }
 }
