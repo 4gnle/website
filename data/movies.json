@@ -1316,8 +1316,8 @@
     "rating": 9,
     "ratedAt": "2026-11-29T11:45:05.79Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BOGQwZTQ0YzgtZjk5Mi00NTg1LTg0MmMtZmNjNGUwYjhjNWJhXkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 7.5,
+    "metascore": 78
   },
   {
     "id": "tt0418689",
@@ -1886,8 +1886,8 @@
     "rating": 9,
     "ratedAt": "2026-12-07T16:35:54.885Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BZmMyMTBmZmMtZjNiNS00OTBiLThjZjUtNDQwZTE4MGVjYTFiXkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 7.8,
+    "metascore": 85
   },
   {
     "id": "tt0327056",
@@ -4246,8 +4246,8 @@
     "rating": 8,
     "ratedAt": "2026-10-26T23:19:55.125Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BMDg5NDFkNTctZWE2ZC00MDYzLThlYjItZTljZDY3NTcwNjA3XkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 7.2,
+    "metascore": 77
   },
   {
     "id": "tt0375679",
@@ -6776,7 +6776,7 @@
     "rating": 8,
     "ratedAt": "2026-11-09T04:09:36.583Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BOGZjZWI1NTItOGUwZC00YWZkLWIxZWEtNzE2ZTIxODdjNmZmXkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
+    "imdbRating": 7.4,
     "metascore": null
   },
   {
@@ -9406,8 +9406,8 @@
     "rating": 8,
     "ratedAt": "2026-12-07T16:35:09.761Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 8.7,
+    "metascore": 98
   },
   {
     "id": "tt1790885",
@@ -11036,8 +11036,8 @@
     "rating": 7,
     "ratedAt": "2026-11-23T21:28:16.469Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 6.5,
+    "metascore": 66
   },
   {
     "id": "tt1499658",
@@ -11726,8 +11726,8 @@
     "rating": 7,
     "ratedAt": "2026-10-29T01:14:16.839Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BMGJjYzVhYjEtNWYwMy00YTk5LWExMjYtNTdjODMyZTU3MzQwXkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 7.8,
+    "metascore": 79
   },
   {
     "id": "tt1470827",
@@ -12226,8 +12226,8 @@
     "rating": 7,
     "ratedAt": "2026-11-28T17:55:22.645Z",
     "poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_QL75_UX480_.jpg",
-    "imdbRating": null,
-    "metascore": null
+    "imdbRating": 6.8,
+    "metascore": 68
   },
   {
     "id": "tt0473075",
